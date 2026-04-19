@@ -59,6 +59,13 @@ class Config:
     sim_classifier_model_path: str = "models/mamba_classifier_sim.pt"
     ton_lstm_model_path: str = "models/lstm_classifier_ton.pt"
     sim_lstm_model_path: str = "models/lstm_classifier_sim.pt"
+    ton_rf_model_path: str = "models/rf_classifier_ton.joblib"
+    sim_rf_model_path: str = "models/rf_classifier_sim.joblib"
+
+    # Random Forest hyperparameters
+    rf_n_estimators: int = 200
+    rf_max_depth: int | None = None
+    rf_min_samples_leaf: int = 1
 
     # Training loss histories
     loss_dir: str = "results/losses"
