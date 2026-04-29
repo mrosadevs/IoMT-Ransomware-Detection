@@ -59,6 +59,15 @@ class Config:
     sim_classifier_model_path: str = "models/mamba_classifier_sim.pt"
     ton_lstm_model_path: str = "models/lstm_classifier_ton.pt"
     sim_lstm_model_path: str = "models/lstm_classifier_sim.pt"
+    ton_xgb_model_path: str = "models/xgb_classifier_ton.joblib"
+    sim_xgb_model_path: str = "models/xgb_classifier_sim.joblib"
+
+    # XGBoost hyperparameters
+    xgb_n_estimators: int = 300
+    xgb_max_depth: int = 6
+    xgb_learning_rate: float = 0.1
+    xgb_subsample: float = 0.9
+    xgb_colsample_bytree: float = 0.9
 
     # Training loss histories
     loss_dir: str = "results/losses"
